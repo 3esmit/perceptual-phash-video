@@ -1,0 +1,13 @@
+[package]
+name = "perceptual-phash-video"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.90"
+description = "Rust implementation of libpHash video fingerprints using scene detection and keyframe DCT hashes."
+license = "AGPL-3.0-or-later"
+repository = "https://github.com/3esmit/perceptual-phash-video"
+
+[dependencies]
+perceptual-core = { git = "https://github.com/3esmit/perceptual-core.git", rev = "995938f8dbbf4dccb1b945a9b8704f1573a644f1" }
+perceptual-lib-dct = { git = "https://github.com/3esmit/perceptual-lib-dct.git", rev = "a46402538b3ac1a3b408c4baed10353fafa90b67" }
+perceptual-lib-mh = { git = "https://github.com/3esmit/perceptual-lib-mh.git", rev = "598a8a077134d2df70fe27d9ca09ac33c25a775e" }
