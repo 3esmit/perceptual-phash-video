@@ -17,7 +17,7 @@ Each case counts equally in the median. [See per-input timings and resource use]
 Add the library to a Rust project with Cargo.
 
 ```sh
-cargo add --git https://github.com/3esmit/rust-phash-video.git --branch codex/hash-compatibility-benchmarks phash-video
+cargo add --git https://github.com/3esmit/rust-phash-video.git --branch main phash-video
 ```
 
 ```rust
