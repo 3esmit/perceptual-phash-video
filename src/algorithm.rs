@@ -2,8 +2,7 @@
 //! while the DCT uses a separate bicubic conversion of the original frame.
 
 use crate::Rgb;
-use perceptual_lib_dct as lib_dct;
-use perceptual_lib_mh::blur_line;
+use lib_mh::blur_line;
 use std::array;
 
 const SIDE: usize = 32;
