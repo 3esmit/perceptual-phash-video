@@ -4,7 +4,13 @@ Version 0.1.0
 
 Rust implementation of libpHash video fingerprints using scene detection and keyframe DCT hashes.
 
-[**Benchmark results**](#performance) · **86.64× to 140.16× speedup** over the reference across 4 inputs. Rust used **98.85% to 99.29% less time** per call. All 4 outputs matched.
+| Reference | Median time saved | Speedup range | Rust faster | Exact matches |
+| --- | ---: | ---: | ---: | ---: |
+| libpHash | **99.08%** | 86.64×–140.16× | 4/4 | 4/4 |
+
+The reference decodes and scales video. Rust receives decoded frames and thumbnails.
+
+Each case counts equally in the median. [See per-input timings and resource use](#performance).
 
 ## Usage
 
@@ -30,7 +36,7 @@ Differences between 64-bin luma histograms identify scene changes. The hash uses
 
 ## Performance
 
-Times are medians per call. **Time vs. reference** shows the percentage of time saved or added. **Speedup** is reference time divided by Rust time. Values above 1× favor Rust.
+Times are medians per call. Time saved is the difference between the reference and Rust times divided by the reference time. Speedup is the reference time divided by the Rust time. Values above 1× favor Rust.
 
 Sizes list frame count, width and height. The C++ reference opens a lossless FFV1 clip and scales its frames. Rust receives decoded RGB and 32×32 luma thumbnails.
 
