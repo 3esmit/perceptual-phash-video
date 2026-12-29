@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.90"
 description = "Rust implementation of libpHash video fingerprints using scene detection and keyframe DCT hashes."
+keywords = ["libphash", "scene-detection", "dct", "video-fingerprinting", "video-hashing"]
 license = "AGPL-3.0-or-later"
 repository = "https://github.com/3esmit/rust-phash-video"
 
